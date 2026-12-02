@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RadioAnatomy - 3D, CT, MRI</title>
+<meta name="description" content="Human anatomy in 3D, scrolled as CT and MRI sections, with real CT cases and spotters. A free Android app by Dr. Abhishek Rajput.">
+<meta name="theme-color" content="#07080d">
+<meta property="og:type" content="website">
+<meta property="og:title" content="RadioAnatomy - 3D, CT, MRI">
+<meta property="og:description" content="Human anatomy in 3D, scrolled as CT and MRI sections, with real CT cases.">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="in">
+  <a class="brand" href="index.html"><img src="assets/img/icon.webp" width="34" height="34" alt=""><span class="wm">Radio<b>Anatomy</b></span></a>
+  <nav class="links" aria-label="Main">
+    <a href="#features">Features</a><a href="#faq">FAQ</a><a href="#credits">Credits</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a>
+  </nav>
+  <a class="btn main sm" href="https://play.google.com/store/apps/details?id=com.drabhishekrajput.radioanatomy">Get the app</a>
+</div></header>
+
+<main id="main">
+<section class="hero" aria-labelledby="app-name">
+  <div class="title">
+    <div class="name">
+      <img src="assets/img/icon.webp" width="88" height="88" alt="RadioAnatomy app icon">
+      <h1 id="app-name"><span class="wm">Radio<b>Anatomy</b></span><small>3D, CT and MRI anatomy for Android</small></h1>
+    </div>
+    <p class="lead">Human anatomy in 3D, scrolled as CT and MRI sections, with real CT cases.</p>
+    <p class="sub">A 3D human anatomy atlas and a cross-sectional anatomy trainer in one app, by Dr.&nbsp;Abhishek&nbsp;Rajput. Rotate a complete body, peel it layer by layer, scroll it as a scan and test yourself with spotters.</p>
+    <div class="cta">
+      <a class="btn main" href="https://play.google.com/store/apps/details?id=com.drabhishekrajput.radioanatomy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5v11M7.5 10l4.5 4.5 4.5-4.5M4.5 19.5h15"/></svg>Get it on Google Play</a>
+      <a class="btn ghost" href="#features">See what's inside</a>
+    </div>
+  </div>
+
+  <div class="figs">
+    <div class="fig"><b>3,885</b><span>tappable structures in 10 layers</span></div>
+    <div class="fig"><b>0.5 mm</b><span>between CT and MRI slices, head to toe</span></div>
+    <div class="fig"><b>21</b><span>real CT cases, every structure outlined</span></div>
+    <div class="fig"><b>17</b><span>detailed organs in the Organ lab</span></div>
+  </div>
+
+  <div class="strip" id="strip" tabindex="0" role="region" aria-label="App screens, scroll sideways">
+    <figure><img src="assets/img/shots/01-anatomy-3d.webp" width="600" height="1067" alt="App screen: human anatomy in 3D, more than 3,800 structures in 10 body systems"></figure>
+    <figure><img src="assets/img/shots/02-ct-sections.webp" width="600" height="1067" loading="lazy" alt="App screen: scroll through CT sections, axial, coronal and sagittal, head to toe"></figure>
+    <figure><img src="assets/img/shots/03-mri.webp" width="600" height="1067" loading="lazy" alt="App screen: see it on MRI, as T1, T2, FLAIR, STIR, PD and PD fat-sat"></figure>
+    <figure><img src="assets/img/shots/04-real-ct-cases.webp" width="600" height="1067" loading="lazy" alt="App screen: a real CT case of an aortic dissection with every structure outlined"></figure>
+    <figure><img src="assets/img/shots/05-spotters.webp" width="600" height="1067" loading="lazy" alt="App screen: spotters, name the structure at the arrow on CT, MRI and X-ray"></figure>
+    <figure><img src="assets/img/shots/06-joint-mri.webp" width="600" height="1067" loading="lazy" alt="App screen: knee MRI on PD fat-sat"></figure>
+    <figure><img src="assets/img/shots/07-angiography.webp" width="600" height="1067" loading="lazy" alt="App screen: angiography views of arteries or veins, as on DSA or a CT angiogram"></figure>
+    <figure><img src="assets/img/shots/08-variants.webp" width="600" height="1067" loading="lazy" alt="App screen: anatomical variants, how common each is and why it matters, with sources"></figure>
+  </div>
+  <div class="strip-nav">
+    <button type="button" id="prev" aria-label="Previous screens">&#8249;</button>
+    <button type="button" id="next" aria-label="Next screens">&#8250;</button>
+  </div>
+</section>
+
+<section class="band" id="features" aria-labelledby="features-h">
+  <div class="in">
+    <div class="head">
+      <h2 id="features-h">One body, in 3D and in every slice</h2>
+      <p>The 3D model, its CT and MRI sections and the simulated X-rays come from one body, so a structure you tap in 3D can be found in every slice. The real CT cases add real patients' scans.</p>
+    </div>
+    <div class="grid2">
+      <article class="card feat">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.8 20.5 7.5v9L12 21.2 3.5 16.5v-9z" fill="currentColor" fill-opacity=".18"/><path d="M3.5 7.5 12 12.2l8.5-4.7M12 12.2v9"/></svg></div>
+        <h3>3D anatomy atlas</h3>
+        <p>A complete body to rotate, peel and explore.</p>
+        <ul class="ticks">
+          <li>Bones, muscles, joints and ligaments, heart and vessels, brain and nerves, lymphatics, organs, fasciae and skin</li>
+          <li>Tap any structure for its name, Latin term, region and description</li>
+          <li>X-ray mode fades any layer; hide, isolate or focus on a part, or slide a thin 3D cut through the model</li>
+          <li>Origins and insertions of about 150 muscles</li>
+        </ul>
+      </article>
+      <article class="card feat">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5 21 8l-9 4.5L3 8z" fill="currentColor" fill-opacity=".2"/><path d="m3 12 9 4.5 9-4.5M3 16l9 4.5 9-4.5"/></svg></div>
+        <h3>CT and MRI sections</h3>
+        <p>The same body, scrolled as a thin-slice scan in axial, coronal and sagittal planes.</p>
+        <ul class="ticks">
+          <li>CT windows for soft tissue, lung, bone and brain, with approximate Hounsfield units</li>
+          <li>MRI as T1, T2, FLAIR, STIR, PD and PD fat-sat, with the typical signal of each tissue</li>
+          <li>Contrast-filled heart and vessels, gas and fluid in the bowel, fat between the organs</li>
+          <li>Tap to name, labels, cine, pinch to zoom and the vertebral level of each slice</li>
+        </ul>
+      </article>
+      <article class="card feat">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="10.5" r="7.8" fill="currentColor" fill-opacity=".18"/><circle cx="12" cy="10.5" r="3.3"/><path d="M2.5 20.8h19"/></svg></div>
+        <h3>Real CT cases</h3>
+        <p>Anonymised scans from open research datasets, with each structure outlined and named on tap, with its HU.</p>
+        <ul class="ticks">
+          <li>Normal chest, abdomen, pelvis, neck, heart and a CT angiogram of the aorta</li>
+          <li>A ruptured brain aneurysm with its haematoma, stroke, pulmonary embolism, aortic dissection and aneurysm, a lung nodule</li>
+          <li>Lung, liver, kidney, pancreatic and colon cancers, each opening on the lesion</li>
+          <li>Each case downloads once from Google Play, then opens offline</li>
+        </ul>
+      </article>
+      <article class="card feat">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="15.5" cy="15.5" r="5.5" fill="currentColor" fill-opacity=".18"/><circle cx="15.5" cy="15.5" r="1.6" fill="currentColor"/><path d="M3.5 3.5l7 7M10.5 5.5v5h-5"/></svg></div>
+        <h3>Spotters</h3>
+        <p>An arrow points at a structure on CT, MRI or X-ray: name it.</p>
+        <ul class="ticks">
+          <li>Pick from four or type the answer; near misses and a missing side get part marks</li>
+          <li>CT spotters are real scans; MRI and X-ray spotters are made from the 3D model</li>
+          <li>Every image is made fresh, so sets don't repeat</li>
+          <li>Review each answer with the structure outlined; missed ones come back more often</li>
+        </ul>
+      </article>
+      <article class="card feat">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 2.5v6.2a3.5 3.5 0 0 0 7 0V2.5" fill="currentColor" fill-opacity=".18"/><path d="M8.5 21.5v-5.3a3.5 3.5 0 0 1 7 0v5.3" fill="currentColor" fill-opacity=".18"/><path d="M4.5 12.45h2.5M17 12.45h2.5"/></svg></div>
+        <h3>Joint MRI</h3>
+        <p>Musculoskeletal anatomy in each joint's standard planes, cut live.</p>
+        <ul class="ticks">
+          <li>Shoulder, elbow, wrist and hand, hip, knee, ankle and foot, lumbar and cervical spine</li>
+          <li>PD fat-sat (T2 for the spine), oblique shoulder planes and disc-parallel spine axials</li>
+          <li>Menisci, labra, cruciate and collateral ligaments, rotator cuff, cartilage and joint fluid</li>
+        </ul>
+      </article>
+      <article class="card feat">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5V10c0 2.5-5 3.5-5 7v4.5M12 10c0 2.5 5 3.5 5 7v4.5M12 6.5 8 4.5M12 6.5l4-2"/></svg></div>
+        <h3>Angiography and normal values</h3>
+        <p>Vessels as on a DSA or a CT angiogram, and reference sizes with their sources.</p>
+        <ul class="ticks">
+          <li>Arteries or veins: brain, aortic arch, coronary (LAO and RAO), pulmonary, abdominal, renal, pelvis, legs and arm</li>
+          <li>Rotate in 3D and tap a vessel to name it</li>
+          <li>Normal adult sizes on 127 structure cards, each with its source and DOI</li>
+        </ul>
+      </article>
+      <article class="card feat">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 21v-8a6 6 0 0 1 6-6h6.5"/><path d="M15.5 4l3 3-3 3"/><path d="M6 12.5V3" stroke-dasharray="2.2 2.6"/></svg></div>
+        <h3>Anatomical variations</h3>
+        <p>For about 125 structures: how often each variant occurs, what it looks like and why it matters clinically.</p>
+        <ul class="ticks">
+          <li>Figures from published studies, mostly meta-analyses, with links</li>
+          <li>23 variants shown in 3D and in the CT and MRI slices: bovine aortic arch, retro-aortic left renal vein, cervical rib, fabella, os trigonum and more</li>
+        </ul>
+      </article>
+      <article class="card feat">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2z" fill="currentColor" fill-opacity=".18"/></svg></div>
+        <h3>Organ lab and quiz</h3>
+        <p>Detailed organs from the Human Reference Atlas, and a quiz that learns what you miss.</p>
+        <ul class="ticks">
+          <li>Heart, lungs, kidney, liver, eye, knee, larynx, pancreas, prostate and more, in 3D and in sections</li>
+          <li>Find-it quiz by body region: the app names a structure, you tap it</li>
+          <li>Search in English, Latin, French, Spanish, Portuguese and Italian</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="faq" aria-labelledby="faq-h">
+  <div class="in">
+    <div class="head">
+      <h2 id="faq-h">Good to know</h2>
+      <p>Free, offline after one sign-in, and honest about which images are real scans.</p>
+    </div>
+    <dl class="faq">
+      <div><dt>What does it cost?</dt><dd>Nothing. There are no ads, no in-app purchases and no subscription.</dd></div>
+      <div><dt>Do I need an account?</dt><dd>You sign in once with your Google account. The app keeps only your Google account ID, your name and the date you first signed in. See the <a href="privacy.html">privacy policy</a>.</dd></div>
+      <div><dt>Does it work offline?</dt><dd>Yes, once you have signed in. The 3D models, sections and texts come with the app. Each real CT case downloads from Google Play the first time you open it, or all at once, and then opens offline.</dd></div>
+      <div><dt>How much space do the CT cases take?</dt><dd>About 156&nbsp;MB for all of them. They are not part of the install: download only the ones you want, and remove them in the app to free space.</dd></div>
+      <div><dt>Which phones does it run on?</dt><dd>Android 7.0 or newer. The slices are drawn by the phone's graphics chip, and phones without a suitable one draw them in a simpler way. There is no iPhone version.</dd></div>
+      <div><dt>Are the images real scans?</dt><dd>The CT cases are real, anonymised scans from open research datasets. The CT and MRI sections, the MRI and X-ray spotters and the angiography views are simulated from the 3D model, with approximate CT values and MRI signal.</dd></div>
+      <div><dt>Can I use it to diagnose patients?</dt><dd>No. RadioAnatomy is for education only. It is not medical advice and not a diagnostic tool.</dd></div>
+      <div><dt>How do I delete my account?</dt><dd>In the app: Settings &rarr; Account &rarr; Delete my account. Without the app, follow the steps on <a href="delete-account.html">Delete your account</a>.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="dev-h">
+  <div class="in dev">
+    <div>
+      <h2 id="dev-h">Built for anatomy and radiology learners</h2>
+      <p>RadioAnatomy is developed by Dr.&nbsp;Abhishek&nbsp;Rajput for:</p>
+      <ul class="chips">
+        <li>MBBS and medical students</li>
+        <li>NEET PG and INI-CET aspirants</li>
+        <li>Radiology residents (MD/DNB, FRCR)</li>
+        <li>USMLE learners</li>
+        <li>Nursing, physiotherapy and dental students</li>
+      </ul>
+      <a class="btn ghost" href="https://play.google.com/store/apps/developer?id=Dr.+Abhishek+Rajput">All apps by Dr. Abhishek Rajput</a>
+    </div>
+    <div class="card">
+      <p style="color:var(--dim);font-size:15px;margin:0 0 14px">Also by the developer</p>
+      <div class="app">
+        <img src="assets/img/personal-pacs.webp" width="64" height="64" alt="Personal PACS icon" loading="lazy">
+        <div><h3>Personal PACS</h3><p>DICOM viewer and reporting for Windows</p></div>
+      </div>
+      <div class="app-links">
+        <a class="btn main sm" href="https://apps.microsoft.com/detail/9N40HS3XK6N0">Microsoft Store</a>
+        <a class="btn ghost sm" href="https://personalpacs.gt.tc/?i=1">Website</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="credits" aria-labelledby="credits-h">
+  <div class="in">
+    <div class="head">
+      <h2 id="credits-h">Built on open data</h2>
+      <p>The 3D models, descriptions and CT cases are adapted from openly licensed sources and shared under their terms. The app lists them all under Settings &rarr; About &amp; credits.</p>
+    </div>
+    <p style="color:var(--soft);margin:0 0 8px;max-width:62em">The meshes were simplified, recoloured, converted to glTF and split into layers. The adapted body models are shared under CC BY-SA 4.0 and the Human Reference Atlas organs under CC BY 4.0. The CT cases were cropped to the body and stored with 8-bit companded HU; they keep their datasets' licences, and the Decathlon cases, given model-made outlines of the other structures, are shared under CC BY-SA 4.0.</p>
+    <details class="credits">
+      <summary>All sources and their licences</summary>
+      <div class="scroll">
+      <table class="stack">
+        <thead><tr><th>Source</th><th>Used for</th><th>Licence</th></tr></thead>
+        <tbody>
+          <tr><td data-l="Source"><a href="https://github.com/Z-Anatomy/Models-of-human-anatomy">Z-Anatomy</a> (G. Kervyn, M. Zielinski, L. Vinent and translators)</td><td data-l="Used for">Body model, structure names and translations</td><td data-l="Licence"><a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></td></tr>
+          <tr><td data-l="Source"><a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html">BodyParts3D</a>, &copy; The Database Center for Life Science</td><td data-l="Used for">The base of Z-Anatomy's models</td><td data-l="Licence"><a href="https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en">CC BY-SA 2.1 JP</a></td></tr>
+          <tr><td data-l="Source">Wikipedia contributors (via Z-Anatomy)</td><td data-l="Used for">Structure descriptions</td><td data-l="Licence"><a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></td></tr>
+          <tr><td data-l="Source"><a href="https://humanatlas.io/3d-reference-library">HuBMAP Human Reference Atlas</a>, 3D Reference Organs (K. Browne, H. Schlehlein et al.)</td><td data-l="Used for">Organ lab, kidneys in the body</td><td data-l="Licence"><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></td></tr>
+          <tr><td data-l="Source"><a href="https://doi.org/10.5281/zenodo.10047292">TotalSegmentator dataset v2.0.1</a> (Wasserthal et al., <i>Radiology: Artificial Intelligence</i> 2023)</td><td data-l="Used for">Normal anatomy CT cases with their segmentations</td><td data-l="Licence"><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></td></tr>
+          <tr><td data-l="Source"><a href="http://medicaldecathlon.com">Medical Segmentation Decathlon</a> (Antonelli et al., <i>Nature Communications</i> 2022)</td><td data-l="Used for">Lung, pancreatic, colon and liver tumour cases with their outlines</td><td data-l="Licence"><a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></td></tr>
+          <tr><td data-l="Source"><a href="https://doi.org/10.6084/m9.figshare.c.4107803.v1">FUMPE</a> (Masoudi et al., <i>Scientific Data</i> 2018)</td><td data-l="Used for">Pulmonary embolism case</td><td data-l="Licence"><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></td></tr>
+          <tr><td data-l="Source"><a href="https://doi.org/10.5281/zenodo.10892316">CPAISD</a> (Umerenkov et al., <i>Scientific Data</i> 2025)</td><td data-l="Used for">Acute ischaemic stroke case</td><td data-l="Licence"><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></td></tr>
+          <tr><td data-l="Source"><a href="https://doi.org/10.6084/m9.figshare.22269091">Aortic Dissection Dataset and Segmentations</a> (Mayer et al., <i>Scientific Data</i> 2024)</td><td data-l="Used for">Type B aortic dissection case</td><td data-l="Licence"><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></td></tr>
+          <tr><td data-l="Source"><a href="https://doi.org/10.5281/zenodo.18147026">AortaSeg-60</a> (El Rahal, Rotzinger, Fahrni)</td><td data-l="Used for">Abdominal aortic aneurysm case</td><td data-l="Licence"><a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a></td></tr>
+          <tr><td data-l="Source"><a href="https://doi.org/10.5281/zenodo.15697196">Head CTA intracranial aneurysm dataset</a> (Blagosklonova et al., <i>Data</i> 2026)</td><td data-l="Used for">Ruptured intracranial aneurysm case</td><td data-l="Licence"><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></td></tr>
+          <tr><td data-l="Source"><a href="https://doi.org/10.7937/TCIA.2019.IX49E8NX">C4KC-KiTS</a> (Heller et al.), via the NCI Imaging Data Commons</td><td data-l="Used for">Kidney tumour case</td><td data-l="Licence"><a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></td></tr>
+          <tr><td data-l="Source"><a href="https://doi.org/10.7937/K9/TCIA.2015.LO9QL9SX">LIDC-IDRI</a> (Armato et al., <i>Medical Physics</i> 2011), via the NCI Imaging Data Commons</td><td data-l="Used for">Lung nodule case</td><td data-l="Licence"><a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></td></tr>
+          <tr><td data-l="Source"><a href="https://doi.org/10.7937/TCIA.5FNA-0924">HCC-TACE-Seg</a> (Moawad et al.), via the NCI Imaging Data Commons</td><td data-l="Used for">Hepatocellular carcinoma case</td><td data-l="Licence"><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></td></tr>
+          <tr><td data-l="Source"><a href="https://github.com/wasserth/TotalSegmentator">TotalSegmentator model</a> (J. Wasserthal et al.)</td><td data-l="Used for">Outlined the other structures in the pathology cases (not shipped)</td><td data-l="Licence"><a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a></td></tr>
+          <tr><td data-l="Source">Published studies (68, cited in the app)</td><td data-l="Used for">Figures in the anatomical variations</td><td data-l="Licence">Facts cited</td></tr>
+        </tbody>
+      </table>
+      </div>
+    </details>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="get-h">
+  <div class="in end">
+    <img src="assets/img/icon.webp" width="80" height="80" alt="" loading="lazy">
+    <div>
+      <h2 id="get-h">Get RadioAnatomy</h2>
+      <p>Free on Google Play, for Android 7.0 and newer. For education only: not medical advice and not a diagnostic tool.</p>
+    </div>
+    <a class="btn main" href="https://play.google.com/store/apps/details?id=com.drabhishekrajput.radioanatomy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5v11M7.5 10l4.5 4.5 4.5-4.5M4.5 19.5h15"/></svg>Get it on Google Play</a>
+  </div>
+</section>
+</main>
+
+<footer class="foot"><div class="in">
+  <div>
+    <a class="brand" href="index.html"><img src="assets/img/icon.webp" width="34" height="34" alt="" loading="lazy"><span class="wm">Radio<b>Anatomy</b></span></a>
+    <p>RadioAnatomy - 3D, CT, MRI is developed by Dr. Abhishek Rajput. For education only; not medical advice. Contact: <a href="mailto:Abhishek73rajput@gmail.com">Abhishek73rajput@gmail.com</a></p>
+    <p>&copy; 2026 Dr. Abhishek Rajput. Google Play is a trademark of Google LLC.</p>
+  </div>
+  <nav aria-label="Legal">
+    <a href="privacy.html">Privacy policy</a>
+    <a href="terms.html">Terms and conditions</a>
+    <a href="delete-account.html">Delete your account</a>
+  </nav>
+</div></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>
